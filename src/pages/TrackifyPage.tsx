@@ -81,8 +81,8 @@ function TrackifyPage() {
           { tag: "#TaskManagement", color: "var(--color-tertiary)" },
         ]}
         color="var(--color-trackify)"
-        // link="https://github.com/tejasva-087/trackify"
-        // linkLabel="View repo"
+        link="https://trackify.memorymap.space"
+        linkLabel="View project (Deployed on render so might take time to laod sorry :)"
         img={projectHeroImage}
       />
       {/* Tech stack */}

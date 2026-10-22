@@ -4,7 +4,7 @@ import AppLayout from "./ui/AppLayout";
 import HomePage from "./pages/HomePage";
 import MemoryMapPage from "./pages/MemoryMapPage";
 import TrackifyPage from "./pages/TrackifyPage";
-import RozgaarDhundoPage from "./pages/RozgaarDhundoPage";
+import RozgarDhundoPage from "./pages/RozgarDhundoPage";
 
 function App() {
   return (
@@ -15,7 +15,7 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/memory-map" element={<MemoryMapPage />} />
             <Route path="/trackify" element={<TrackifyPage />} />
-            <Route element={<RozgaarDhundoPage />} path="/rozgar-dhundo" />
+            <Route element={<RozgarDhundoPage />} path="/rozgar-dhundo" />
           </Route>
           <Route element={<Navigate replace to="/" />} path="*" />
         </Routes>

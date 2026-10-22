@@ -65,7 +65,7 @@ const STACK_DETAIL = [
   },
 ];
 
-function RozgaarDhundoPage() {
+function RozgarDhundoPage() {
   return (
     <>
       <ProjectPageLayout
@@ -75,10 +75,9 @@ function RozgaarDhundoPage() {
         tagline="Connecting Local Talent with Everyday Opportunities"
         description="RozgarDhundo.com is a dynamic job-matching platform designed to bridge the gap between job seekers and local employers. Built with a focus on simplicity and accessibility, the platform streamlines the search for blue-collar, freelance, and entry-level roles, enabling quick connections, seamless skill mapping, and transparent hiring for everyday work."
         tags={[
-          { tag: "#WebDev", color: "var(--color-primary)" },
-          { tag: "#WebDesign", color: "var(--color-secondary)" },
-          { tag: "#AI", color: "var(--color-primary-light)" },
-          { tag: "#TaskManagement", color: "var(--color-tertiary)" },
+          { tag: "#WebDev", color: "var(--color-secondary)" },
+          { tag: "#UIUXDesign", color: "var(--color-primary-light)" },
+          { tag: "#JobMatching", color: "var(--color-primary)" },
         ]}
         color="var(--color-trackify)"
         // link="https://github.com/tejasva-087/trackify"
@@ -106,24 +105,8 @@ function RozgaarDhundoPage() {
           })}
         </div>
       </Section>
-      {/* Iframe */}
-      <Section>
-        <Heading
-          type="sectionHeading"
-          className="text-trackify! mb-6! md:mb-12!"
-        >
-          Figma Design
-        </Heading>
-        <iframe
-          style={{ border: "1px solid var(--color-white-tertiary)" }}
-          width="100%"
-          height="600px"
-          src="https://embed.figma.com/design/AUoXR74KMcrL2TEfbrHaM6/Trackify?node-id=1-10&embed-host=share"
-          allowFullScreen
-        />
-      </Section>
     </>
   );
 }
 
-export default RozgaarDhundoPage;
+export default RozgarDhundoPage;

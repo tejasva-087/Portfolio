@@ -79,8 +79,6 @@ function MemoryMapPage() {
           { tag: "#TravelJournal", color: "var(--color-tertiary)" },
         ]}
         color="var(--color-memorymap)"
-        link="https://memorymap.space"
-        linkLabel="View prototype"
         img={projectHeroImage}
       />
 

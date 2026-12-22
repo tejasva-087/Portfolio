@@ -30,7 +30,7 @@ export default function RootLayout({ children }) {
     >
       <body className="bg-neutral-50 font-sans text-neutral-900 antialiased transition-colors">
         <SplitCurtainIntro duration={900} />
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-2 sm:gap-8 sm:px-6 lg:max-w-5xl">
+        <div className="mx-auto w-full max-w-6xl lg:max-w-5xl">
           <Navbar />
           {children}
         </div>
